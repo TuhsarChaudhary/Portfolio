@@ -85,7 +85,7 @@
                 role: 'Software Developer',
                 team: 'ITH-UNOV, United Nations',
                 office: 'UNDP, New Delhi',
-                since: '2025-06',
+                since: '2025-02',
                 languages: ['Python', 'TypeScript', 'SQL'],
                 open_to_work: true
             }
